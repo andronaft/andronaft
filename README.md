@@ -25,6 +25,18 @@ Checks and safely fixes manifests, Helm charts and Kustomize, looks at the live 
 </td>
 <td width="50%" valign="top">
 
+#### 🧗 [kube-belay](https://github.com/andronaft/kube-belay)
+*"What would my AI agent's kubectl write break?"*
+
+A local proxy between your agent and the cluster: every kubectl or helm write is dry-run on the API server, explained in plain words (pods behind a Service, a PVC's data, RBAC, Secrets) and waits for your yes. Hash-chained audit log, no telemetry.
+
+`Go` `kubectl` `helm` `Claude Code` `MCP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### 🩺 [health-os](https://github.com/andronaft/health-os)
 *My health records, in my own Postgres, talking to any AI assistant.*
 
@@ -33,8 +45,6 @@ Labs, meds, wearables and food log behind guarded MCP tools. Safety rules are co
 `Python` `PostgreSQL` `pgvector` `MCP`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 🔦 [Logbeam](https://github.com/andronaft/Logbeam)
@@ -45,6 +55,8 @@ A browser extension: colored levels, stack traces that stick together, field fil
 `TypeScript` `Chrome` `Firefox`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🗜️ [FileForge](https://github.com/andronaft/FileForge)
@@ -55,9 +67,7 @@ A browser extension and web app with 51 tools: crop, resize, adjust, collage, co
 `JavaScript` `Chrome` `Firefox` `PWA`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 #### ☕ [jvm-fit](https://github.com/andronaft/jvm-fit)
 *"Will this JVM actually fit in its container?"*
@@ -73,7 +83,7 @@ Reads your pod spec and JVM flags together and tells you before deploy: heap plu
 ### 📦 Latest releases
 
 <!-- LATEST:START -->
-- 🚀 **[kube-belay v0.2.0](https://github.com/andronaft/kube-belay/releases/tag/v0.2.0)** · 2026-11-28
+- 🚀 **[kube-belay v0.3.0](https://github.com/andronaft/kube-belay/releases/tag/v0.3.0)** · 2026-11-30
 - 🚀 **[FileForge v1.9.0](https://github.com/andronaft/FileForge/releases/tag/v1.9.0)** · 2026-11-26
 - 🚀 **[k8s-guardian v0.8.0](https://github.com/andronaft/k8s-guardian/releases/tag/v0.8.0)** · 2026-11-20
 - 🚀 **[Logbeam v0.10.0](https://github.com/andronaft/Logbeam/releases/tag/v0.10.0)** · 2026-11-20
