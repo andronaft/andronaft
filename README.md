@@ -83,9 +83,9 @@ Reads your pod spec and JVM flags together and tells you before deploy: heap plu
 ### 📦 Latest releases
 
 <!-- LATEST:START -->
+- 🚀 **[k8s-guardian v0.8.1](https://github.com/andronaft/k8s-guardian/releases/tag/v0.8.1)** · 2026-12-04
 - 🚀 **[kube-belay v0.3.0](https://github.com/andronaft/kube-belay/releases/tag/v0.3.0)** · 2026-11-30
 - 🚀 **[FileForge v1.9.0](https://github.com/andronaft/FileForge/releases/tag/v1.9.0)** · 2026-11-26
-- 🚀 **[k8s-guardian v0.8.0](https://github.com/andronaft/k8s-guardian/releases/tag/v0.8.0)** · 2026-11-20
 - 🚀 **[Logbeam v0.10.0](https://github.com/andronaft/Logbeam/releases/tag/v0.10.0)** · 2026-11-20
 - 🚀 **[health-os v0.4.0](https://github.com/andronaft/health-os/releases/tag/v0.4.0)** · 2026-11-20
 <!-- LATEST:END -->
