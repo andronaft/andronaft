@@ -80,6 +80,20 @@ Reads your pod spec and JVM flags together and tells you before deploy: heap plu
 </tr>
 </table>
 
+### 📐 Open formulas and data
+
+The maths behind my calculator apps, as small tested JavaScript with sources, and the reference tables behind them as open data (CC BY 4.0, each with a DOI):
+
+- 🌡️ [hvac-charging-formulas](https://github.com/andronaft/hvac-charging-formulas): superheat, subcooling, PT charts, EPA leak rate
+- ⚡ [electrician-calc-formulas](https://github.com/andronaft/electrician-calc-formulas): voltage drop, wire size, AWG ↔ mm²
+- 🏊 [pool-chemistry-formulas](https://github.com/andronaft/pool-chemistry-formulas): CSI, LSI, chlorine and acid doses
+- 🏠 [roofing-formulas](https://github.com/andronaft/roofing-formulas) · 🧱 [concrete-slab-formulas](https://github.com/andronaft/concrete-slab-formulas)
+- 🧼 [soap-lye-formulas](https://github.com/andronaft/soap-lye-formulas) · 🍞 [sourdough-formulas](https://github.com/andronaft/sourdough-formulas)
+- 🐝 [beekeeping-formulas](https://github.com/andronaft/beekeeping-formulas) · 🐠 [aquarium-water-formulas](https://github.com/andronaft/aquarium-water-formulas)
+- 📊 [dredev-open-data](https://github.com/andronaft/dredev-open-data): 13 datasets, from refrigerant PT tables to rebar sizes
+
+Try them in the browser: [zhukovskyi.space/calculators](https://zhukovskyi.space/calculators/)
+
 ### 📦 Latest releases
 
 <!-- LATEST:START -->
