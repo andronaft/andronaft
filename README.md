@@ -97,11 +97,11 @@ Try them in the browser: [zhukovskyi.space/calculators](https://zhukovskyi.space
 ### 📦 Latest releases
 
 <!-- LATEST:START -->
+- 🚀 **[health-os v0.5.0](https://github.com/andronaft/health-os/releases/tag/v0.5.0)** · 2026-12-17
 - 🚀 **[k8s-guardian v0.8.1](https://github.com/andronaft/k8s-guardian/releases/tag/v0.8.1)** · 2026-12-04
 - 🚀 **[kube-belay v0.3.0](https://github.com/andronaft/kube-belay/releases/tag/v0.3.0)** · 2026-11-30
 - 🚀 **[FileForge v1.9.0](https://github.com/andronaft/FileForge/releases/tag/v1.9.0)** · 2026-11-26
 - 🚀 **[Logbeam v0.10.0](https://github.com/andronaft/Logbeam/releases/tag/v0.10.0)** · 2026-11-20
-- 🚀 **[health-os v0.4.0](https://github.com/andronaft/health-os/releases/tag/v0.4.0)** · 2026-11-20
 <!-- LATEST:END -->
 
 ### 🧪 What I'm into
